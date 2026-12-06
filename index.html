@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Omar Ashraf — Full-Stack Engineer · ECPC Problem Solver · Cybersecurity</title>
+  <meta
+    name="description"
+    content="Portfolio of Omar Ashraf Abd-Elghani — Full-Stack Software Engineer, ECPC Competitive Programmer, Cybersecurity Enthusiast, and Head of HR at CAT Reloaded."
+  />
+  <meta property="og:title" content="Omar Ashraf — Software Engineer & ECPC Problem Solver" />
+  <meta
+    property="og:description"
+    content="Full-Stack Software Engineer, ECPC Contestant, Cybersecurity Enthusiast & Head of HR @ CAT Reloaded."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://3mooro.github.io" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090b'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='28' fill='%23ffffff'%3EOA%3Ctspan fill='%23b92025'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E"
+  />
+</head>
+<body>
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Subtle Background Grid & Aura -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-aura" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Omar Ashraf Home">
+        OA<span class="accent">.</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#ecpc">ECPC</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="assets/Omar-Ashraf-CV.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-outline">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          CV
+        </a>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark and light theme" title="Toggle Theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <button class="icon-btn mobile-toggle" id="mobileToggle" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#ecpc">ECPC &amp; Problem Solving</a>
+      <a href="#skills">Skills &amp; Languages</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <a href="assets/Omar-Ashraf-CV.pdf" target="_blank" rel="noopener" class="drawer-cv">Download CV (PDF)</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>Open to Software Engineering &amp; Research Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Omar Ashraf<span class="accent">.</span>
+          </h1>
+
+          <p class="hero-role">
+            Full-Stack Software Engineer <span class="sep">·</span>
+            <strong>ECPC</strong> Problem Solver <span class="sep">·</span>
+            Cybersecurity &amp; Embedded Enthusiast
+          </p>
+
+          <p class="hero-desc">
+            Communications &amp; Computer Engineering student at <strong>Mansoura University</strong> and
+            <strong>Head of HR at CAT Reloaded</strong>. I engineer secure production web platforms,
+            real-time automation systems, and hardware-software integrations — grounded in
+            competitive algorithmic problem solving.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              Explore Projects
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="assets/Omar-Ashraf-CV.pdf" target="_blank" rel="noopener" class="btn btn-outline">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              Download CV
+            </a>
+            <button type="button" class="btn btn-ghost copy-email-btn" data-email="omarashraf88998@gmail.com">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+              Copy Email
+            </button>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-val">1,270<span class="accent">+</span></span>
+              <span class="metric-label">Members on Prod Platform</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val">ECPC</span>
+              <span class="metric-label">Competitive Programmer</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val">12<span class="accent">+</span></span>
+              <span class="metric-label">Languages &amp; Core Stacks</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Developer Terminal Card -->
+        <div class="hero-card reveal">
+          <div class="terminal">
+            <div class="terminal-bar">
+              <div class="terminal-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="terminal-title">omar@mansoura: ~/profile.json</span>
+              <span class="terminal-badge">LIVE</span>
+            </div>
+            <pre class="terminal-body"><code><span class="t-brace">{</span>
+  <span class="t-key">"name"</span>: <span class="t-str">"Omar Ashraf Abd-Elghani"</span>,
+  <span class="t-key">"handle"</span>: <span class="t-str">"@3mooro"</span>,
+  <span class="t-key">"location"</span>: <span class="t-str">"Mansoura, Egypt"</span>,
+  <span class="t-key">"degree"</span>: <span class="t-str">"B.Sc. CCE — Mansoura University"</span>,
+  <span class="t-key">"leadership"</span>: <span class="t-str">"Head of HR @ CAT Reloaded"</span>,
+  <span class="t-key">"competitiveProgramming"</span>: <span class="t-brace">{</span>
+    <span class="t-key">"contest"</span>: <span class="t-accent">"ECPC Contestant"</span>,
+    <span class="t-key">"community"</span>: <span class="t-str">"ICPC Mansoura"</span>,
+    <span class="t-key">"primaryLang"</span>: <span class="t-str">"C++"</span>
+  <span class="t-brace">}</span>,
+  <span class="t-key">"productionSystems"</span>: <span class="t-brace">[</span>
+    <span class="t-str">"dashboard.catreloaded.org"</span>,
+    <span class="t-str">"api.catreloaded.org"</span>,
+    <span class="t-str">"QR + Notion Attendance Engine"</span>
+  <span class="t-brace">]</span>,
+  <span class="t-key">"focus"</span>: <span class="t-brace">[</span><span class="t-str">"Full-Stack"</span>, <span class="t-str">"Cybersecurity"</span>, <span class="t-str">"Automation"</span><span class="t-brace">]</span>
+<span class="t-brace">}</span></code></pre>
+            <div class="terminal-footer">
+              <div class="social-row">
+                <a href="https://github.com/3mooro" target="_blank" rel="noopener" aria-label="GitHub">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+                  github.com/3mooro
+                </a>
+                <a href="https://www.linkedin.com/in/3moor/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                  linkedin.com/in/3moor
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Pillars -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">01 / About</span>
+          <h2>Engineering across software, security &amp; hardware</h2>
+          <p class="section-sub">
+            Motivated and versatile engineer with a multidisciplinary foundation in full-stack software development,
+            cybersecurity, electronics integration, and algorithmic problem solving — driven to build reliable,
+            high-impact systems and lead technical communities.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="card pillar reveal">
+            <div class="pillar-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Full-Stack Systems</h3>
+            <p>
+              Designing type-safe REST APIs, distributed PostgreSQL/CockroachDB schemas with Prisma,
+              OAuth2 + PKCE auth flows, and fast React / Astro interfaces.
+            </p>
+          </article>
+
+          <article class="card pillar reveal">
+            <div class="pillar-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+            </div>
+            <h3>Problem Solving &amp; ECPC</h3>
+            <p>
+              ECPC competitive programmer writing optimized C++ solutions across graphs, dynamic programming,
+              number theory, and advanced data structures.
+            </p>
+          </article>
+
+          <article class="card pillar reveal">
+            <div class="pillar-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Cybersecurity &amp; Linux</h3>
+            <p>
+              Hands-on with cybersecurity principles, Kali Linux, system administration, Burp Suite,
+              access control hardening, and CTF challenges.
+            </p>
+          </article>
+
+          <article class="card pillar reveal">
+            <div class="pillar-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
+            </div>
+            <h3>Electronics &amp; Automation</h3>
+            <p>
+              Integrating hardware with software (Arduino / CCE) and automating organizational workflows
+              with Notion API, QR check-in systems, and Python bots.
+            </p>
+          </article>
+        </div>
+
+        <!-- Education Strip -->
+        <div class="edu-strip card reveal">
+          <div class="edu-left">
+            <span class="tag tag-accent">Education</span>
+            <h3>B.Sc. in Communications &amp; Computer Engineering (CCE)</h3>
+            <p>Faculty of Engineering, Mansoura University — Mansoura, Egypt</p>
+          </div>
+          <div class="edu-right">
+            <span class="mono-pill">Mansoura University</span>
+            <span class="mono-pill">Engineering · CCE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head-row reveal">
+          <div>
+            <span class="eyebrow">02 / Projects</span>
+            <h2>Systems &amp; Products I&apos;ve Built</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
+            <button class="filter-btn" data-filter="automation" role="tab" aria-selected="false">Automation</button>
+            <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web &amp; EdTech</button>
+            <button class="filter-btn" data-filter="security" role="tab" aria-selected="false">Security &amp; CP</button>
+          </div>
+        </div>
+
+        <!-- Flagship Featured Project -->
+        <article class="card flagship-card reveal" data-category="fullstack">
+          <div class="flagship-top">
+            <div>
+              <div class="flagship-badges">
+                <span class="tag tag-accent">Flagship Production Platform</span>
+                <span class="tag">1,270+ Members</span>
+                <span class="tag">17 Circles · 15 Sub-Circles</span>
+              </div>
+              <h3>CAT Reloaded Team Management &amp; Recruitment Platform</h3>
+              <p class="flagship-lead">
+                Architected and shipped the full-stack production dashboard and API powering CAT Reloaded&apos;s
+                entire internal operations — uniting authentication, HR circle-scoped governance, seasonal filtration,
+                multi-phase recruitment, and automated communications.
+              </p>
+            </div>
+            <div class="flagship-links">
+              <a href="https://dashboard.catreloaded.org" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                Live Dashboard
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="flagship-features">
+            <div class="feat-item">
+              <h4>CAT OAuth2 + PKCE &amp; RBAC</h4>
+              <p>Integrated official CAT ID + 6-digit email OTP OAuth2 flow, strict HR circle-scoped access control (<code>HrCircleAssignment</code>), and graduated alumni gating.</p>
+            </div>
+            <div class="feat-item">
+              <h4>Atomic Season Filtration Engine</h4>
+              <p>Unified Tech &amp; Non-Tech single-submission filtration (Stay, Transfer, Join, Leave, None), circle freeze/unfreeze controls, HR review workflow, instant activation &amp; ExcelJS exports.</p>
+            </div>
+            <div class="feat-item">
+              <h4>Recruitment, Onboarding &amp; SMTP</h4>
+              <p>Multi-phase applicant pipeline (Form → Task → Interview → Catian conversion), private S3 signed document URLs, strikes &amp; leave management, and dynamic SMTP campaigns with per-circle WhatsApp templates.</p>
+            </div>
+          </div>
+
+          <div class="tech-row">
+            <span>TypeScript</span>
+            <span>Node.js</span>
+            <span>Express 5</span>
+            <span>Prisma ORM</span>
+            <span>CockroachDB</span>
+            <span>React</span>
+            <span>TanStack Query</span>
+            <span>Tailwind CSS</span>
+            <span>OAuth2 PKCE</span>
+            <span>Docker</span>
+          </div>
+        </article>
+
+        <!-- Secondary Projects Grid -->
+        <div class="projects-grid">
+          <article class="card project-card reveal" data-category="automation">
+            <div class="project-head">
+              <span class="tag tag-accent">Automation · Hardware/QR</span>
+            </div>
+            <h3>Automated QR Attendance &amp; Tracking System</h3>
+            <p>
+              Built a dynamic QR code-based attendance system to streamline entry and live participant tracking.
+              Integrated directly with a Notion database for real-time data syncing and zero-manual record management.
+            </p>
+            <ul class="project-points">
+              <li>Dynamic QR generation &amp; instant check-in validation</li>
+              <li>Real-time bidirectional sync with Notion API databases</li>
+            </ul>
+            <div class="tech-row">
+              <span>Python</span>
+              <span>Notion API</span>
+              <span>QR Code Systems</span>
+              <span>REST APIs</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="automation fullstack">
+            <div class="project-head">
+              <span class="tag tag-accent">Full-Stack Automation</span>
+            </div>
+            <h3>Orientation Day Event Management System</h3>
+            <p>
+              Created a custom web-based registration and logistics platform for a large-scale Orientation Day event.
+              Engineered backend pipelines to collect, structure, and automatically export attendee and multi-vendor
+              catering orders into centralized spreadsheets.
+            </p>
+            <ul class="project-points">
+              <li>Multi-vendor catering order aggregation &amp; validation</li>
+              <li>Automated spreadsheet generation for operations teams</li>
+            </ul>
+            <div class="tech-row">
+              <span>JavaScript</span>
+              <span>Node.js</span>
+              <span>Spreadsheet Automation</span>
+              <span>HTML5 / CSS3</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="web fullstack">
+            <div class="project-head">
+              <span class="tag">EdTech · Astro</span>
+              <div class="card-links">
+                <a href="https://github.com/3mooro/my-saudi-math-site" target="_blank" rel="noopener" title="Source Code">GitHub ↗</a>
+                <a href="https://3mooro.github.io/my-saudi-math-site" target="_blank" rel="noopener" title="Live Site">Live ↗</a>
+              </div>
+            </div>
+            <h3>Darsni &amp; KSA Educational Platforms</h3>
+            <p>
+              Multi-portal educational web applications and content dashboards built with Astro for fast static
+              delivery and clean content workflows across multiple learning portals (Darsni &amp; KSA Math).
+            </p>
+            <ul class="project-points">
+              <li>Paired student portals with dedicated admin dashboards</li>
+              <li>Repos: <code>darsni-site</code>, <code>darsni-dashboard</code>, <code>ksa-dashboard</code></li>
+            </ul>
+            <div class="tech-row">
+              <span>Astro</span>
+              <span>TypeScript</span>
+              <span>Tailwind CSS</span>
+              <span>GitHub Pages</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="security web">
+            <div class="project-head">
+              <span class="tag tag-accent">Cybersecurity · CTF</span>
+              <div class="card-links">
+                <a href="https://github.com/3mooro/CAT_CTF" target="_blank" rel="noopener">GitHub ↗</a>
+                <a href="https://3mooro.github.io/CAT_CTF" target="_blank" rel="noopener">Live ↗</a>
+              </div>
+            </div>
+            <h3>CAT CTF — Capture The Flag Portal</h3>
+            <p>
+              Dedicated competition web portal built for CAT Reloaded&apos;s Capture The Flag cybersecurity event,
+              delivering event briefings, challenge tracks, and competitor onboarding.
+            </p>
+            <div class="tech-row">
+              <span>Cybersecurity</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="security web">
+            <div class="project-head">
+              <span class="tag">Competitive Programming</span>
+              <div class="card-links">
+                <a href="https://github.com/3mooro/GOC" target="_blank" rel="noopener">GOC ↗</a>
+                <a href="https://github.com/3mooro/icpc" target="_blank" rel="noopener">ICPC ↗</a>
+              </div>
+            </div>
+            <h3>Game of Coders (GOC) &amp; ICPC Portals</h3>
+            <p>
+              Interactive web portals crafted for the Game of Coders competition and the ICPC Mansoura
+              problem-solving community, showcasing tracks, rules, schedules, and registration links.
+            </p>
+            <div class="tech-row">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>GitHub Pages</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="automation">
+            <div class="project-head">
+              <span class="tag">Bots · Backend</span>
+            </div>
+            <h3>Discord &amp; Training Camp Automation Bots</h3>
+            <p>
+              Custom Python bots backed by SQLite to automate server role &amp; permission management,
+              channel cloning, and participant tracking across technical training camps.
+            </p>
+            <div class="tech-row">
+              <span>Python</span>
+              <span>Discord API</span>
+              <span>SQLite</span>
+              <span>Linux</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Competitive Programming & ECPC Spotlight -->
+    <section class="section" id="ecpc">
+      <div class="container">
+        <div class="ecpc-panel card reveal">
+          <div class="ecpc-left">
+            <span class="eyebrow">03 / Competitive Programming</span>
+            <h2>Problem Solver &amp; <span class="accent">ECPC</span> Contestant</h2>
+            <p>
+              Algorithmic problem solving is the foundation of how I write software. Competing in the
+              <strong>Egyptian Collegiate Programming Contest (ECPC)</strong> trained me to break down
+              ambiguous problems under pressure, reason rigorously about time &amp; space complexity,
+              and ship bug-free code quickly.
+            </p>
+            <div class="ecpc-stats">
+              <div class="ecpc-stat">
+                <strong>ECPC</strong>
+                <span>Official Contestant</span>
+              </div>
+              <div class="ecpc-stat">
+                <strong>C++</strong>
+                <span>Primary CP Language</span>
+              </div>
+              <div class="ecpc-stat">
+                <strong>ICPC Mansoura</strong>
+                <span>Active Community</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="ecpc-right">
+            <p class="toolkit-title">Core Algorithmic Toolkit</p>
+            <div class="algo-grid">
+              <span>C++ STL</span>
+              <span>Graph Theory (BFS / DFS)</span>
+              <span>Shortest Paths (Dijkstra)</span>
+              <span>Dynamic Programming</span>
+              <span>Binary &amp; Ternary Search</span>
+              <span>Greedy Algorithms</span>
+              <span>Number Theory</span>
+              <span>Combinatorics</span>
+              <span>DSU &amp; MST</span>
+              <span>Trees &amp; LCA</span>
+              <span>Segment Trees</span>
+              <span>Two Pointers &amp; Sliding Window</span>
+              <span>Bit Manipulation</span>
+              <span>Prefix Sums &amp; Diff Arrays</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills & All Programming Languages -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">04 / Technical Arsenal</span>
+          <h2>Programming Languages &amp; Technologies</h2>
+          <p class="section-sub">
+            From low-level C/C++ and embedded electronics to TypeScript full-stack platforms, Python automation, and Linux security tooling.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card skill-group reveal">
+            <h3>
+              <span class="dot-accent"></span>
+              Programming Languages
+            </h3>
+            <div class="skill-chips">
+              <span class="chip chip-strong">C++</span>
+              <span class="chip chip-strong">C</span>
+              <span class="chip chip-strong">TypeScript</span>
+              <span class="chip chip-strong">JavaScript (ES6+)</span>
+              <span class="chip chip-strong">Python</span>
+              <span class="chip chip-strong">SQL</span>
+              <span class="chip">C#</span>
+              <span class="chip">Java</span>
+              <span class="chip">Go</span>
+              <span class="chip">Bash / Shell</span>
+              <span class="chip">HTML5</span>
+              <span class="chip">CSS3</span>
+            </div>
+          </div>
+
+          <div class="card skill-group reveal">
+            <h3>
+              <span class="dot-accent"></span>
+              Backend, Auth &amp; Databases
+            </h3>
+            <div class="skill-chips">
+              <span class="chip chip-strong">Node.js</span>
+              <span class="chip chip-strong">Express.js</span>
+              <span class="chip chip-strong">Prisma ORM</span>
+              <span class="chip chip-strong">PostgreSQL</span>
+              <span class="chip chip-strong">CockroachDB</span>
+              <span class="chip">SQLite</span>
+              <span class="chip">OAuth2 + PKCE</span>
+              <span class="chip">JWT &amp; RBAC</span>
+              <span class="chip">REST API Design</span>
+              <span class="chip">Nodemailer / SMTP</span>
+              <span class="chip">ExcelJS</span>
+              <span class="chip">S3 Signed URLs</span>
+            </div>
+          </div>
+
+          <div class="card skill-group reveal">
+            <h3>
+              <span class="dot-accent"></span>
+              Frontend &amp; Web Engineering
+            </h3>
+            <div class="skill-chips">
+              <span class="chip chip-strong">React</span>
+              <span class="chip chip-strong">Tailwind CSS</span>
+              <span class="chip chip-strong">Astro</span>
+              <span class="chip">Vite</span>
+              <span class="chip">TanStack React Query</span>
+              <span class="chip">React Router</span>
+              <span class="chip">Recharts</span>
+              <span class="chip">Responsive Design</span>
+            </div>
+          </div>
+
+          <div class="card skill-group reveal">
+            <h3>
+              <span class="dot-accent"></span>
+              Cybersecurity, Systems &amp; Hardware
+            </h3>
+            <div class="skill-chips">
+              <span class="chip chip-strong">Cybersecurity Principles</span>
+              <span class="chip chip-strong">Kali Linux</span>
+              <span class="chip chip-strong">Linux SysAdmin</span>
+              <span class="chip">Burp Suite</span>
+              <span class="chip">CTF</span>
+              <span class="chip">Docker</span>
+              <span class="chip">Git &amp; GitHub</span>
+              <span class="chip">Arduino</span>
+              <span class="chip">Electronics Integration</span>
+              <span class="chip">Notion API</span>
+              <span class="chip">QR Code Systems</span>
+              <span class="chip">Spreadsheet Automation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Leadership Timeline -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">05 / Experience &amp; Leadership</span>
+          <h2>Leadership &amp; Engineering Journey</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item card reveal">
+            <div class="timeline-meta">
+              <span class="tag tag-accent">Leadership &amp; Engineering</span>
+              <span class="timeline-org">CAT Reloaded · Mansoura University</span>
+            </div>
+            <h3>Head of HR &amp; Core Platform Builder</h3>
+            <ul class="project-points">
+              <li>Leading HR strategy, talent management, and organizational operations across <strong>17 technical &amp; non-technical circles</strong> and <strong>1,270+ members</strong>.</li>
+              <li>Architected and deployed the production <strong>CAT Reloaded Team Management Dashboard</strong> (OAuth2 PKCE, RBAC, Season Filtration, Recruitment Pipeline, SMTP Email Campaigns).</li>
+              <li>Coordinating cross-circle technical &amp; non-technical events including Orientation Day, CAT CTF, and Game of Coders.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item card reveal">
+            <div class="timeline-meta">
+              <span class="tag">Competitive Programming</span>
+              <span class="timeline-org">ECPC · ICPC Mansoura</span>
+            </div>
+            <h3>Competitive Programmer &amp; ECPC Contestant</h3>
+            <ul class="project-points">
+              <li>Competed in the <strong>Egyptian Collegiate Programming Contest (ECPC)</strong> solving timed algorithmic challenges in C++.</li>
+              <li>Built community web portals and participated in problem-solving training across graphs, DP, greedy, and number theory.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item card reveal">
+            <div class="timeline-meta">
+              <span class="tag">Independent Builder</span>
+              <span class="timeline-org">Software, Automation &amp; EdTech</span>
+            </div>
+            <h3>Full-Stack &amp; Automation Systems Developer</h3>
+            <ul class="project-points">
+              <li>Delivered custom QR-to-Notion attendance tracking and event catering spreadsheet automation systems.</li>
+              <li>Built and deployed multi-portal Astro educational websites and dashboards (Darsni &amp; KSA Math).</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card card reveal">
+          <span class="eyebrow">06 / Contact</span>
+          <h2>Let&apos;s build something impactful together<span class="accent">.</span></h2>
+          <p class="contact-sub">
+            Whether you&apos;re hiring for a software engineering role, collaborating on a secure web platform,
+            or looking for a driven problem solver — my inbox is always open.
+          </p>
+
+          <div class="contact-grid">
+            <a href="mailto:omarashraf88998@gmail.com" class="contact-tile">
+              <span class="tile-label">Email</span>
+              <span class="tile-value">omarashraf88998@gmail.com</span>
+            </a>
+            <a href="https://www.linkedin.com/in/3moor/" target="_blank" rel="noopener" class="contact-tile">
+              <span class="tile-label">LinkedIn</span>
+              <span class="tile-value">linkedin.com/in/3moor</span>
+            </a>
+            <a href="https://github.com/3mooro" target="_blank" rel="noopener" class="contact-tile">
+              <span class="tile-label">GitHub</span>
+              <span class="tile-value">github.com/3mooro</span>
+            </a>
+            <a href="tel:+201210603349" class="contact-tile">
+              <span class="tile-label">Phone (Egypt)</span>
+              <span class="tile-value">+20 121 060 3349</span>
+            </a>
+          </div>
+
+          <div class="contact-actions">
+            <a href="mailto:omarashraf88998@gmail.com" class="btn btn-primary">Send an Email</a>
+            <button type="button" class="btn btn-outline copy-email-btn" data-email="omarashraf88998@gmail.com">
+              Copy Email Address
+            </button>
+            <a href="assets/Omar-Ashraf-CV.pdf" target="_blank" rel="noopener" class="btn btn-outline">
+              Download CV (PDF)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="yearNow"></span> <strong>Omar Ashraf Abd-Elghani</strong> · Mansoura, Egypt</p>
+      <p class="footer-motto">Once A <span class="accent">CAT</span>ian, Always A <span class="accent">CAT</span>ian</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
