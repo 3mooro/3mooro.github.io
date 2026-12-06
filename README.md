@@ -2,7 +2,7 @@
 
 Live Portfolio: **https://3mooro.github.io**
 
-Personal engineering portfolio for **Omar Ashraf Abd-Elghani** — Full-Stack Software Engineer, ECPC Competitive Programmer, Cybersecurity Enthusiast, and Head of HR at CAT Reloaded.
+Personal engineering portfolio for **Omar Ashraf Abd-Elghani** — Full-Stack Software Engineer, ECPC Competitive Programmer, Cybersecurity Enthusiast, and XHead of HR at CAT Reloaded.
 
 ## Highlights
 - Responsive dark & light theme with `#b92025` crimson accent
